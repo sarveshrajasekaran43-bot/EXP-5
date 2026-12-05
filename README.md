@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:sarvesh . R** | | **Reg. No.:26013036** | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:29/11/26** | | **Batch / Section:26ODJo84** | |
 
 ---
 
@@ -60,14 +60,15 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 ## CIRCUIT DIAGRAM
 
 ### A. Line regulation
+<img width="714" height="1600" alt="WhatsApp Image 2026-12-05 at 23 26 32" src="https://github.com/user-attachments/assets/04f686ac-44f8-4f61-9f2d-a58b62449c28" />
 
-*[ Insert the line regulation circuit diagram here ]*
 
 **Figure 1:** Zener voltage regulator – line regulation
 
 ### B. Load regulation
 
-*[ Insert the load regulation circuit diagram here ]*
+<img width="743" height="1600" alt="WhatsApp Image 2026-12-05 at 23 26 13" src="https://github.com/user-attachments/assets/14cc65d1-ef46-47fc-9ab4-f340a32a62db" />
+
 
 **Figure 2:** Zener voltage regulator – load regulation
 
@@ -76,44 +77,26 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 Build the Zener regulator circuit in Proteus using the 1N4735A, the series resistor and the load. Vary the input voltage (line regulation) and the load resistance (load regulation), and paste screenshots showing the meter readings.
 
 ### A. Line regulation – simulation
+<img width="1048" height="606" alt="Screenshot 2026-12-05 233234" src="https://github.com/user-attachments/assets/c189e347-daf6-44e6-881b-2a3358a1a305" />
 
-*[ Paste the Proteus line regulation simulation screenshot here ]*
 
 **Figure 3:** Proteus simulation – line regulation
 
 ### B. Load regulation – simulation
 
-*[ Paste the Proteus load regulation simulation screenshot here ]*
+<img width="997" height="557" alt="Screenshot 2026-12-05 233243" src="https://github.com/user-attachments/assets/aeee373d-96b1-4efa-bf15-d4a73d7fa63a" />
+
 
 **Figure 4:** Proteus simulation – load regulation
 
 ## TABULATION
 
 ### A. Line regulation (RL = ________ Ω, constant)
-
-| S. No. | Input voltage Vin (V) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+<img width="1005" height="647" alt="Screenshot 2026-12-05 233251" src="https://github.com/user-attachments/assets/6b8a9411-f34f-41c0-a455-5f1f6a6bb5fb" />
 
 ### B. Load regulation (Vin = ________ V, constant; VNL = ________ V)
+<img width="1022" height="692" alt="Screenshot 2026-12-05 233259" src="https://github.com/user-attachments/assets/18eec303-af88-4270-82ba-e9c88db8d567" />
 
-| S. No. | Load resistance RL (Ω) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
 
 ## FORMULAE
 
@@ -127,13 +110,15 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ### A. Line regulation (Vin vs Vo)
 
-*[ Paste / draw the line regulation graph here ]*
+<img width="772" height="398" alt="Screenshot 2026-12-05 233814" src="https://github.com/user-attachments/assets/575fbb4b-8f87-4aab-96a9-011698931701" />
+
 
 **Figure 5:** Line regulation characteristics
 
 ### B. Load regulation (RL vs Vo)
 
-*[ Paste / draw the load regulation graph here ]*
+<img width="627" height="505" alt="Screenshot 2026-12-05 233824" src="https://github.com/user-attachments/assets/ab054931-1aad-47f0-944a-054e4ad9a51c" />
+
 
 **Figure 6:** Load regulation characteristics
 
